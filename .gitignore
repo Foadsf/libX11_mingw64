@@ -1,0 +1,87 @@
+# Build artifacts
+*.o
+*.lo
+*.la
+*.dll
+*.dll.a
+*.exe
+*.so
+*.dylib
+*.a
+
+# Libtool and autotools generated files
+.libs/
+.deps/
+Makefile
+Makefile.in
+config.log
+config.status
+config.cache
+libtool
+autom4te.cache/
+configure
+aclocal.m4
+
+# Backup files
+*~
+*.bak
+*.orig
+*.rej
+.#*
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Generated documentation
+*.pdf
+*.dvi
+*.ps
+
+# Installation directories (if building locally)
+/usr/
+/mingw64/
+/opt/
+
+# Test executables and output
+test-*
+*.test
+*.log
+*.trs
+
+# Package files
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.zip
+
+# Generated locale files
+nls/*.dir
+nls/*.alias
+nls/locale.alias.l*
+nls/locale.dir.l*
+nls/compose.dir.l*
+
+# Generated man pages
+man/*/*.3
+man/*/*.5
+
+# Generated pkg-config files
+*.pc
+
+# Generated header files
+include/X11/XlibConf.h
+src/config.h
+src/config.h.in
+
+# Stamp files
+stamp-h1
